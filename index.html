@@ -1,0 +1,786 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Whitepace</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css" />
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        body {
+            overflow-x: hidden;
+        }
+
+        .navbar {
+            width: 100%;
+            min-height: 75px;
+            background-color: #033773;
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+            padding: 10px 5%;
+        }
+
+        .logo {
+            width: 20%;
+        }
+
+        .logo h1 {
+            font-size: 30px;
+            color: #fff;
+            text-transform: uppercase;
+            background: linear-gradient(90deg, #ffffff, #91c6ff, #4F9CF9);
+            -webkit-background-clip: text;
+            background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .menu {
+            width: 40%;
+            display: flex;
+            justify-content: space-around;
+        }
+
+        .menu a,
+.footmenu a {
+    position: relative;
+    text-decoration: none;
+    font-size: 16px;
+    color: white;
+    transition: color 0.3s ease;
+}
+
+.menu a::after,
+.footmenu a::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -7px;
+    width: 0;
+    height: 2px;
+    background: #4F9CF9;
+    transition: width 0.3s ease;
+}
+
+.menu a:hover,
+.footmenu a:hover {
+    color: #91c6ff;
+}
+
+.menu a:hover::after,
+.footmenu a:hover::after {
+    width: 100%;
+}
+
+        .btn {
+            width: 25%;
+            display: flex;
+            justify-content: space-around;
+            gap: 10px;
+        }
+
+        .btn button {
+            padding: 10px 15px;
+            border-radius: 8px;
+            background-color: transparent;
+            border: 2px solid white;
+            color: white;
+            cursor: pointer;
+            white-space: nowrap;
+            transition: all 0.3s ease;
+        }
+
+        .btn button:hover {
+            background-color: #4F9CF9;
+            border-color: #4F9CF9;
+            transform: translateY(-3px);
+        }
+
+        .btn .btn1 {
+            width: 35%;
+        }
+
+        .btn .btn2 {
+            width: 65%;
+        }
+
+        button {
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        .btn3:hover,
+        .btn4:hover,
+        .btn5:hover,
+        .btn6:hover,
+        .btn7:hover,
+        .btn8:hover {
+            background-color: #2775d7;
+            transform: translateY(-3px);
+            box-shadow: 0 6px 15px rgba(39, 117, 215, 0.25);
+        }
+
+        .div1 h1,
+        .div11 h1,
+        .div111 h1,
+        .div1111 h1,
+        .div11111 h1,
+        .sec-6 h1 {
+            background: linear-gradient(90deg, #4F9CF9, #8fc5ff, #ffffff);
+            -webkit-background-clip: text;
+            background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .sec-1 {
+            min-height: 600px;
+            background-color: #033773;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 50px 5%;
+        }
+
+        .hero-section {
+            width: 100%;
+            max-width: 1200px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 40px;
+        }
+
+        .hero-section .box1,
+        .hero-section .box2 {
+            width: 45%;
+        }
+
+        .div1 h1 {
+            font-size: 45px;
+            line-height: 1.3;
+            margin-bottom: 20px;
+        }
+
+        .div1 p {
+            font-size: 18px;
+            color: white;
+            line-height: 30px;
+        }
+
+        .btnn {
+            margin-top: 30px;
+        }
+
+        .btn3,
+        .btn4,
+        .btn5,
+        .btn6,
+        .btn7,
+        .btn8 {
+            padding: 15px 30px;
+            background-color: #4F9CF9;
+            color: white;
+            border: none;
+            border-radius: 8px;
+            font-size: 16px;
+        }
+
+        .box2 img,
+        .box22 img,
+        .box111 img,
+        .box2222 img,
+        .box11111 img {
+            width: 100%;
+            height: auto;
+            display: block;
+            border-radius: 10px;
+        }
+
+        .sec-2 {
+            width: 100%;
+            min-height: 600px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 50px 5%;
+            background-color: white;
+        }
+
+        .maindiv2 {
+            width: 100%;
+            max-width: 1200px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 50px;
+        }
+
+        .box11,
+        .box22 {
+            width: 45%;
+        }
+
+        .div11 h1 {
+            font-size: 45px;
+            margin-bottom: 25px;
+            text-transform: uppercase;
+        }
+
+        .div11 p {
+            font-size: 18px;
+            color: #333;
+            line-height: 30px;
+        }
+
+        .btnnn {
+            margin-top: 30px;
+        }
+
+        .sec-3 {
+            width: 100%;
+            min-height: 600px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 50px 5%;
+            background-color: #043873;
+        }
+
+        .maindiv3 {
+            width: 100%;
+            max-width: 1200px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 50px;
+        }
+
+        .box111,
+        .box222 {
+            width: 45%;
+        }
+
+        .div111 h1 {
+            font-size: 45px;
+            margin-bottom: 25px;
+            text-transform: uppercase;
+        }
+
+        .div111 p {
+            font-size: 18px;
+            color: white;
+            line-height: 30px;
+        }
+
+        .btnnnn {
+            margin-top: 30px;
+        }
+
+        .sec-4 {
+            width: 100%;
+            min-height: 600px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 50px 5%;
+            background-color: white;
+        }
+
+        .maindiv4 {
+            width: 100%;
+            max-width: 1200px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 50px;
+        }
+
+        .box1111,
+        .box2222 {
+            width: 45%;
+        }
+
+        .div1111 h1 {
+            font-size: 45px;
+            line-height: 1.3;
+            margin-bottom: 25px;
+            text-transform: uppercase;
+        }
+
+        .div1111 p {
+            font-size: 18px;
+            color: #333;
+            line-height: 30px;
+        }
+
+        .btnnnnn {
+            margin-top: 30px;
+        }
+
+        .sec-5 {
+            width: 100%;
+            min-height: 600px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 50px 5%;
+            background-color: #043873;
+        }
+
+        .maindiv5 {
+            width: 100%;
+            max-width: 1200px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 50px;
+        }
+
+        .box11111,
+        .box22222 {
+            width: 45%;
+        }
+
+        .div11111 h1 {
+            font-size: 45px;
+            line-height: 1.3;
+            margin-bottom: 25px;
+            text-transform: uppercase;
+        }
+
+        .div11111 p {
+            font-size: 18px;
+            color: white;
+            line-height: 30px;
+        }
+
+        .btnnnnnn {
+            margin-top: 30px;
+        }
+
+        .sec-6 {
+            width: 100%;
+            min-height: 450px;
+            padding: 80px 5%;
+            background-color: #033773;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+        }
+
+        .sec-6 .text {
+            max-width: 850px;
+        }
+
+        .sec-6 h1 {
+            font-size: 45px;
+            line-height: 1.3;
+            margin-bottom: 25px;
+        }
+
+        .sec-6 p {
+            color: #fff;
+            font-size: 18px;
+            line-height: 30px;
+            margin-bottom: 30px;
+        }
+
+        .footer {
+            width: 100%;
+            background-color: #021f45;
+            padding: 55px 5% 25px;
+            color: white;
+        }
+
+        .maindiv6 {
+            max-width: 1200px;
+            margin: auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 30px;
+        }
+
+        .head h2 {
+            font-size: 28px;
+            margin-bottom: 12px;
+            background: linear-gradient(90deg, #ffffff, #91c6ff, #4F9CF9);
+            -webkit-background-clip: text;
+            background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .head p {
+            font-size: 14px;
+            color: #c5d6e9;
+        }
+
+        .footmenu {
+            display: flex;
+            gap: 25px;
+            flex-wrap: wrap;
+        }
+
+        .icons-foot {
+            display: flex;
+            gap: 20px;
+        }
+
+        .icons-foot i {
+            font-size: 22px;
+            color: white;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        .icons-foot i:hover {
+            color: #4F9CF9;
+            transform: translateY(-4px);
+        }
+
+        .footer-bottom {
+            max-width: 1200px;
+            margin: 35px auto 0;
+            padding-top: 20px;
+            border-top: 1px solid rgba(255, 255, 255, 0.2);
+            text-align: center;
+            color: #a9bfd8;
+            font-size: 13px;
+        }
+
+        @media (max-width: 768px) {
+
+            .navbar {
+                flex-direction: column;
+                gap: 20px;
+                padding: 20px;
+            }
+
+            .logo,
+            .menu,
+            .btn {
+                width: 100%;
+            }
+
+            .logo {
+                text-align: center;
+            }
+
+            .menu {
+                flex-wrap: wrap;
+                gap: 15px;
+            }
+
+            .btn {
+                justify-content: center;
+            }
+
+            .btn .btn1,
+            .btn .btn2 {
+                width: auto;
+            }
+
+            .hero-section,
+            .maindiv2,
+            .maindiv3,
+            .maindiv4,
+            .maindiv5 {
+                flex-direction: column;
+                text-align: center;
+                gap: 35px;
+            }
+
+            .sec-1,
+            .sec-2,
+            .sec-3,
+            .sec-4,
+            .sec-5 {
+                padding: 40px 20px;
+            }
+
+            .hero-section .box1,
+            .hero-section .box2,
+            .box11,
+            .box22,
+            .box111,
+            .box222,
+            .box1111,
+            .box2222,
+            .box11111,
+            .box22222 {
+                width: 100%;
+            }
+
+            .div1 h1,
+            .div11 h1,
+            .div111 h1,
+            .div1111 h1,
+            .div11111 h1,
+            .sec-6 h1 {
+                font-size: 32px;
+            }
+
+            .div1 p,
+            .div11 p,
+            .div111 p,
+            .div1111 p,
+            .div11111 p,
+            .sec-6 p {
+                font-size: 16px;
+            }
+
+            .sec-6 {
+                padding: 60px 20px;
+            }
+
+            .maindiv6 {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            .footmenu {
+                justify-content: center;
+            }
+
+            .icons-foot {
+                justify-content: center;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .menu {
+                gap: 12px;
+            }
+
+            .menu a {
+                font-size: 14px;
+            }
+
+            .div1 h1,
+            .div11 h1,
+            .div111 h1,
+            .div1111 h1,
+            .div11111 h1,
+            .sec-6 h1 {
+                font-size: 27px;
+            }
+
+            .footmenu {
+                gap: 15px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="navbar">
+        <div class="logo">
+            <h1>Whitepace</h1>
+        </div>
+
+        <div class="menu">
+            <a href="#">Home</a>
+            <a href="#">About</a>
+            <a href="#">Contact</a>
+            <a href="#">Service</a>
+        </div>
+
+        <div class="btn">
+            <button class="btn1">Log in</button>
+            <button class="btn2">Try Whitepace free</button>
+        </div>
+    </div>
+
+    <section class="sec-1">
+        <div class="hero-section">
+            <div class="box1">
+                <div class="div1">
+                    <h1>
+                        GET MORE DONE <br>
+                        WITH WHITESPACE
+                    </h1>
+
+                    <p>
+                        Discover more products and services
+                        tailored just for you.
+                    </p>
+                </div>
+
+                <div class="btnn">
+                    <button class="btn3">Try Whitepace Free</button>
+                </div>
+            </div>
+
+            <div class="box2">
+                <img src="image1.jpg" alt="Whitepace workspace">
+            </div>
+        </div>
+    </section>
+
+    <section class="sec-2">
+        <div class="maindiv2">
+            <div class="box11">
+                <div class="div11">
+                    <h1>Project Management</h1>
+
+                    <p>
+                        Lorem ipsum dolor, sit amet consectetur
+                        adipisicing elit. Dolores quisquam,
+                        labore quod pariatur, soluta culpa id
+                        perferendis deserunt dicta et laborum
+                        reprehenderit perspiciatis sit tempore.
+                    </p>
+                </div>
+
+                <div class="btnnn">
+                    <button class="btn4">Get More</button>
+                </div>
+            </div>
+
+            <div class="box22">
+                <img src="image2.png" alt="Project Management">
+            </div>
+        </div>
+    </section>
+
+    <section class="sec-3">
+        <div class="maindiv3">
+            <div class="box111">
+                <img src="image3.png" alt="Work Together">
+            </div>
+
+            <div class="box222">
+                <div class="div111">
+                    <h1>WORK TOGETHER</h1>
+
+                    <p>
+                        Lorem ipsum dolor sit amet consectetur,
+                        adipisicing elit. Iusto magni et nihil
+                        sequi quos fugit numquam doloremque?
+                        Enim, eos quo.
+                    </p>
+                </div>
+
+                <div class="btnnnn">
+                    <button class="btn5">Try It Now</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="sec-4">
+        <div class="maindiv4">
+            <div class="box1111">
+                <div class="div1111">
+                    <h1>
+                        USE AS <br>
+                        EXTENSION
+                    </h1>
+
+                    <p>
+                        Lorem ipsum dolor sit amet consectetur
+                        adipisicing elit. Aut possimus saepe
+                        iste distinctio beatae? Eum incidunt
+                        neque vero nisi! Nemo!
+                    </p>
+
+                    <div class="btnnnnn">
+                        <button class="btn6">Let's Start</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="box2222">
+                <img src="image5.jpg" alt="Use as Extension">
+            </div>
+        </div>
+    </section>
+
+    <section class="sec-5">
+        <div class="maindiv5">
+
+            <div class="box11111">
+                <img src="image05.jpg" alt="Customize your needs">
+            </div>
+
+            <div class="box22222">
+                <div class="div11111">
+                    <h1>
+                        CUSTOMIZE <br>
+                        IT TO <br>
+                        YOUR NEEDS
+                    </h1>
+
+                    <p>
+                        Lorem ipsum dolor, sit amet consectetur
+                        adipisicing elit. Atque expedita ipsum
+                        obcaecati consequatur, harum cum aspernatur?
+                    </p>
+                </div>
+
+                <div class="btnnnnnn">
+                    <button class="btn7">Start</button>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="sec-6">
+        <div class="text">
+            <h1>YOUR WORK EVERYWHERE YOU ARE</h1>
+
+            <p>
+                Lorem ipsum dolor sit amet consectetur
+                adipisicing elit. Totam doloribus iure
+                commodi magni voluptate voluptatem?
+            </p>
+
+            <button class="btn8">Try Taskey</button>
+        </div>
+    </section>
+
+    <footer class="footer">
+
+        <div class="maindiv6">
+
+            <div class="head">
+                <h2>WHITEPACE</h2>
+                <p>Make your work easier, smarter and better.</p>
+            </div>
+
+            <div class="footmenu">
+                <a href="#">Home</a>
+                <a href="#">About</a>
+                <a href="#">Contact</a>
+                <a href="#">Service</a>
+            </div>
+
+            <div class="icons-foot">
+                <i class="fa-brands fa-github"></i>
+                <i class="fa-brands fa-discord"></i>
+                <i class="fa-brands fa-instagram"></i>
+                <i class="fa-brands fa-whatsapp"></i>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy 2026 Whitepace. All rights reserved.</p>
+        </div>
+
+    </footer>
+
+</body>
+</html>
